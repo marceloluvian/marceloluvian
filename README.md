@@ -67,19 +67,14 @@ Soy creador de **[@luviandev](https://instagram.com/luviandev)** — software, I
 En lo personal me encuentras como **[@marceloluvian](https://instagram.com/marceloluvian)**.
 
 <p align="center">
-  <a href="https://instagram.com/luviandev">
-    <img
-      src="https://img.shields.io/badge/%40luviandev-E84CA0?style=for-the-badge&logo=instagram&logoColor=F6EEDD"
-      alt="@luviandev en Instagram"
-    />
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/marceloluvian">
-    <img
-      src="https://img.shields.io/badge/%40marceloluvian-A78BFA?style=for-the-badge&logo=instagram&logoColor=F6EEDD"
-      alt="@marceloluvian en Instagram"
-    />
-  </a>
+  <a href="https://instagram.com/luviandev"><img src="https://img.shields.io/badge/Instagram-E84CA0?style=for-the-badge&logo=instagram&logoColor=F6EEDD" alt="@luviandev en Instagram" /></a>
+  <a href="https://www.facebook.com/luviandev"><img src="https://img.shields.io/badge/Facebook-F5B143?style=for-the-badge&logo=facebook&logoColor=0A0A0A" alt="@luviandev en Facebook" /></a>
+  <a href="https://www.tiktok.com/@luviandev"><img src="https://img.shields.io/badge/TikTok-3ED58E?style=for-the-badge&logo=tiktok&logoColor=0A0A0A" alt="@luviandev en TikTok" /></a>
+  <a href="https://www.youtube.com/@luviandev"><img src="https://img.shields.io/badge/YouTube-EB4400?style=for-the-badge&logo=youtube&logoColor=0A0A0A" alt="@luviandev en YouTube" /></a>
+</p>
+
+<p align="center">
+  <a href="https://instagram.com/marceloluvian"><img src="https://img.shields.io/badge/%40marceloluvian-A78BFA?style=for-the-badge&logo=instagram&logoColor=F6EEDD" alt="@marceloluvian en Instagram" /></a>
 </p>
 
 ---
